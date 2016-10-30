@@ -3,6 +3,8 @@
   - [[Drawing surface|Form Drawing surface]]
   - [[Single Page Application|Single Page Application]]
   - [[Components|Components]]
+  - [[Portal|Portal]]
+  - [[Process|Process]]
 - [[Component API|Component-API]]
   - [[$runtime|api-runtime]]
   - [[$viewmodel|api-viewmodel]]
