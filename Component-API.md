@@ -3,6 +3,15 @@ SPA FORM Runtime exposes helper API via Component prototype. SPA FORM Runtime au
 ## Helper References
 
 * **this.$runtime** (this.$form) - reference on SPA Form runtime javascript object instance
+
+```javascript
+function fancyAlert(arg) {
+  if(arg) {
+    $.facebox({div:'#foo'})
+  }
+}
+```
+
 * **this.$viewmodel** - reference on SPA Form's VIEWMODEL model object instance
 
 ## Helper Observables
