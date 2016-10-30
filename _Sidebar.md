@@ -1,5 +1,8 @@
 - [About](https://github.com/spaforms365/documentation/wiki)
-- [[Technology features|Technology-features]]
+- [[Form technology features|Technology-features]]
+  - [[Drawing surface|Form Drawing surface]]
+  - [[Single Page Application|Single Page Application]]
+  - [[Components|Components]]
 - [[Component API|Component-API]]
   - [[$runtime|api-runtime]]
   - [[$viewmodel|api-viewmodel]]
