@@ -3,4 +3,4 @@
 [[Technology features|Technology-features]]
 
 [[Component API|Component-API]]
-  - [[$runtime|api-runtime]]
+  [[$runtime|api-runtime]]
