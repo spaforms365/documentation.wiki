@@ -4,3 +4,6 @@
 
 [[Component API|Component-API]]
   - [[$runtime|api-runtime]]
+  - [[$viewmodel|api-viewmodel]]
+  - [[$readonly|api-readonly]]
+  - [[$designmode|api-designmode]]
