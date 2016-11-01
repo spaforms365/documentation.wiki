@@ -6,4 +6,4 @@ SPA Form List is based on out-of-box SharePoint custom list. SPA Form List inher
 
 ![Image of Yaktocat](https://github.com/spaforms365/documentation/blob/master/SPA%20Forms%201.png)
 
-![Image of Design Surface](https://github.com/spaforms365/documentation/blob/master/DesignSurface.gif)
+
