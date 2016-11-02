@@ -1,4 +1,4 @@
-#Drawing Surface
+#Form Drawing Surface
 
 CONFIGURING RESPONSIVE GRID
 ![Image of Design Surface](https://github.com/spaforms365/documentation/blob/master/DesignSurface.gif)
