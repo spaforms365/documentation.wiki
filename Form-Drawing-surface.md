@@ -4,8 +4,8 @@ CONFIGURING RESPONSIVE GRID
 ![Image of Design Surface](https://github.com/spaforms365/documentation/blob/master/DesignSurface.gif)
 
 ---
-
-[[Place Components on the grid|PlaceComponents]]
+MORE VIDEOS:
+[[Place Components on Form|PlaceComponents]]
 
 [[Reset Form to Empty template & ViewModel|ResetToEmpty]]
 
