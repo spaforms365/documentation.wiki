@@ -7,9 +7,6 @@ CONFIGURING RESPONSIVE GRID
 MORE VIDEOS:
 
 * [[Place Components on Form|PlaceComponents]]
-
 * [[Reset Form to Empty template & ViewModel|ResetToEmpty]]
-
 * [[Reset Form to All List Columns template & ViewModel|ResetToAllColumns]]
-
 * [[Reset Form to Release from Source Control|ResetToRelease]]
