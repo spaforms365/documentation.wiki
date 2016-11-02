@@ -5,7 +5,7 @@ CONFIGURING RESPONSIVE GRID
 
 ---
 
-[[Place components on the grid and change device|PlaceComponents]]
+[[Place Components on the grid|PlaceComponents]]
 
 [[Reset Form to Empty template & ViewModel|ResetToEmpty]]
 
