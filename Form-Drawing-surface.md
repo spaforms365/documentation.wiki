@@ -4,7 +4,7 @@ CONFIGURING RESPONSIVE GRID | FABRIC UI
 ![Image of Design Surface](https://github.com/spaforms365/documentation/blob/master/DesignSurface.gif)
 
 ---
-MORE VIDEOS:
+MORE DEMO VIDEOS ON DRAWING SURFACE:
 
 * [[Place Components on Form|PlaceComponents]]
 * [[Reset Form to Empty template & ViewModel|ResetToEmpty]]
