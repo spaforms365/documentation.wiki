@@ -1,0 +1,1 @@
+#Reset Form to Empty Template and ViewModel
