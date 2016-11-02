@@ -5,6 +5,7 @@ CONFIGURING RESPONSIVE GRID
 
 ---
 MORE VIDEOS:
+
 [[Place Components on Form|PlaceComponents]]
 
 [[Reset Form to Empty template & ViewModel|ResetToEmpty]]
