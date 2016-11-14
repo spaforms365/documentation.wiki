@@ -2,16 +2,16 @@
 
 option 1
 ```javascript
-this.mytitle = ko.observable().extend({ listItem: "Title" });
+var mytitle = ko.observable().extend({ listItem: "Title" });
 
 ```
 option2
 ```javascript
-this.mytitle2 = this.Title;
+var mytitle2 = this.Title;
 
 ```
 option3
 ```javascript
-this.mytitle3 = this.$column("Title");
+var mytitle3 = this.$column("Title");
 
 ```
