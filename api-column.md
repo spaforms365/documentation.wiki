@@ -5,12 +5,12 @@ option 1
 var mytitle = ko.observable().extend({ listItem: "Title" });
 
 ```
-option2
+option 2
 ```javascript
 var mytitle2 = this.Title;
 
 ```
-option3
+option 3
 ```javascript
 var mytitle3 = this.$column("Title");
 
