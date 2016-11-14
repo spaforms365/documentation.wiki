@@ -10,5 +10,5 @@
   - [[$viewmodel|api-viewmodel]]
   - [[$readonly|api-readonly]]
   - [[$designmode|api-designmode]]
-  - [[$column|api-column]]
+  - [[ListItem column binding|api-column]]
   - [[$userpermissions|api-userpermissions]]
